@@ -72,8 +72,8 @@ Make sure you have installed:
 Clone the repository:
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
-cd <REPOSITORY_NAME>
+git clone https://github.com/Cavidxxx/api-playwright-practice.git
+cd api-playwright-practice
 ```
 
 Install dependencies:
@@ -123,7 +123,7 @@ npm run test:smoke
 Run all tests:
 
 ```bash
-npm test
+npm run test
 ```
 
 ## Test Reports
